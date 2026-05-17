@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/book", "destination": "/server.js" },
+    { "source": "/bookings", "destination": "/server.js" }
+  ]
+}

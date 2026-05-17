@@ -1,0 +1,8 @@
+node_modules/
+bookings.json
+server.pid
+server.log
+server-error.log
+desktop-screenshot.png
+mobile-screenshot.png
+.env
