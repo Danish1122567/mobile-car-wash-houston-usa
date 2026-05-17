@@ -1,6 +1,17 @@
 {
-  "rewrites": [
-    { "source": "/book", "destination": "/server.js" },
-    { "source": "/bookings", "destination": "/server.js" }
+  "version": 2,
+  "builds": [
+    {
+      "src": "server.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    { "src": "/book", "dest": "/server.js" },
+    { "src": "/bookings", "dest": "/server.js" },
+    { "src": "/style.css", "dest": "/style.css" },
+    { "src": "/script.js", "dest": "/script.js" },
+    { "src": "/assets/(.*)", "dest": "/assets/$1" },
+    { "src": "/", "dest": "/index.html" }
   ]
 }
